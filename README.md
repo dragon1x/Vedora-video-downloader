@@ -80,9 +80,39 @@ Dragon1x
 
 GitHub: "@dragon1x" (https://github.com/dragon1x)
 
----
+
+<h2 align="center">❤️ Support Vedora</h2>
 
 <p align="center">
+  Support the development of Vedora with a cryptocurrency donation.
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <h3>₮ USDT</h3>
+      <p><b>Network: TRC20 (TRON)</b></p>
+      <code>TVHHAVw7t9GMU2MubkiKQ11AiL5rJK2sJ6</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>₿ Bitcoin (BTC)</h3>
+      <p><b>Network: Bitcoin Mainnet</b></p>
+      <code>1BLUDje5itYuJxMSVtKhqUCGu9pYkYCcvn</code>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <b>Thank you for supporting Vedora! ❤️</b>
+</p>
+
+
+
+---
+
+<!-- <p align="center">
   <b>Vedora</b><br>
   Download. Save. Enjoy. ❤️
-</p>
+</p>--> 
